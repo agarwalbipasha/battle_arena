@@ -1,7 +1,7 @@
 # In order to run the project, follow the below steps:
 ## 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone [<repository-url>](https://github.com/agarwalbipasha/battle_arena)
 ```
 ## 2. Navigate to the project directory
 ```bash
